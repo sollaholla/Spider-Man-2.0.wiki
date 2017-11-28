@@ -52,4 +52,4 @@ The following explains what each member is for:
 - Deactivate(): Called once new tech (in the same category) is selected.
 
 
-Once your done, add the attribute `WebTechAttribute` to the top of your class so that it can be detected by the StarkTech ability sub-class. The attribute requires one argument (`Category`), which is the category of your tech in the weapon wheel.
+Once your done, add the attribute `WebTechAttribute` to the top of your class so that it can be detected by the StarkTech ability sub-class. The attribute requires one argument (`CategoryName`), which is the name of the category for your tech in the weapon wheel.
