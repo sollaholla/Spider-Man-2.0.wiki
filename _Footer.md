@@ -1,4 +1,4 @@
-Completed Example:
+Completed WebTech Example:
 ```csharp
 [WebTech("My Category")]
 public class MyStarkTech : Tech
